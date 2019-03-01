@@ -24,4 +24,7 @@
    * Sunwon server với Momo: HTTPS
    * Sunwon server với thiết bị phần cứng: MQTT
    * Sunwon payment web: HTTP
-
+# 6.  Thông tin dự án
+* [Kế hoạch dự án Sunwon ](https://github.com/trunglv2018/sunwon/milestones?direction=asc&sort=due_date&state=open)
+* Mô tả tính năng
+   * Tích hợp thanh toán với Momo
