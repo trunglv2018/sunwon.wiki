@@ -27,4 +27,4 @@
 # 6.  Thông tin dự án
 * [Kế hoạch dự án Sunwon ](https://github.com/trunglv2018/sunwon/milestones?direction=asc&sort=due_date&state=open)
 * Mô tả tính năng
-   * [Tích hợp thanh toán với Momo](https://github.com/trunglv2018/sunwon/wiki/M%C3%B4-t%E1%BA%A3-h%E1%BB%87-th%E1%BB%91ng-thanh-to%C3%A1n-Sunwon)
+   * [Tích hợp thanh toán với Momo](https://github.com/trunglv2018/sunwon/wiki/M%C3%A0n-h%C3%ACnh-t%C3%ADch-h%E1%BB%A3p-thanh-to%C3%A1n-Momo)
